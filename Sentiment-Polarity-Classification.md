@@ -1,5 +1,6 @@
-QuickStart
-===========
+What is does?
+- Sentiment classification
+- ...
 
 Dataset:
 -------
